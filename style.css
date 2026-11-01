@@ -540,7 +540,7 @@ main {
     position: absolute;
     top: 26px;
     left: 0;
-    width: 250px;
+    width: min(250px, calc(100vw - 48px));
     background: white;
     border: 1px solid #e0e4e8;
     border-radius: 8px;
@@ -856,18 +856,22 @@ main {
         gap: 6px;
     }
 
-    /* When the groups stack, the vertical rule would sit stranded
-       at the end of a line, so hide it and let the row gap separate them. */
+    /* The groups wrap often at this width, which would leave the vertical
+       rule stranded at the end of a line — CSS can't detect the wrap, so
+       drop the rule and separate the groups with a wider gap instead. */
     .course-buttons {
+        column-gap: 15px;
         row-gap: 9px;
     }
 
     .btn-divider {
-        margin: 0 4px;
+        display: none;
     }
 
     .flag-note {
-        width: 210px;
+        left: auto;
+        right: 0;
+        width: min(230px, calc(100vw - 48px));
     }
 }
 
