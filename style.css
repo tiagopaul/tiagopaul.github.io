@@ -1215,7 +1215,8 @@ footer {
     font-weight: 600;
     color: rgb(21, 96, 130);
     display: inline-block;
-    min-width: 110px;
+    min-width: 8.5em;   /* fits the longest date, e.g. "September 2026" */
+    margin-right: 1em;  /* constant gap before the conference name */
 }
 
 .course-panel-bibtex {
