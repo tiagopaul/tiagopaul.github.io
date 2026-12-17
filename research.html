@@ -1,9 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<!-- ============================================================= -->
-<!-- HEAD: meta, title, stylesheets, fonts, page-specific styles   -->
-<!-- ============================================================= -->
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,7 +10,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Page-specific styles: filters + search bar -->
     <style>
         .filter-section { margin-bottom: 15px; }
         .filter-label { font-size: 0.9em; color: #666; margin-bottom: 10px; font-weight: 600; }
@@ -30,19 +26,15 @@
 
 <body>
 
-<!-- ============================================================= -->
-<!-- SVG ICON DEFINITIONS: reusable icons referenced via <use/>     -->
-<!-- ============================================================= -->
+<!-- SVG ICON DEFINITIONS -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-        <!-- Document icon -->
         <g id="icon-doc">
             <path d="M3 1.5h6.5L13 5v9.5H3z"/>
             <path d="M9.5 1.5V5H13"/>
             <line x1="5.5" y1="8.5" x2="10.5" y2="8.5"/>
             <line x1="5.5" y1="11" x2="10.5" y2="11"/>
         </g>
-        <!-- Slides icon -->
         <g id="icon-slides">
             <rect x="1.5" y="2" width="13" height="9" rx="0.5"/>
             <line x1="8" y1="11" x2="8" y2="14"/>
@@ -51,19 +43,16 @@
             <line x1="8" y1="8.5" x2="8" y2="4.5"/>
             <line x1="11" y1="8.5" x2="11" y2="5.5"/>
         </g>
-        <!-- Single author icon -->
         <g id="icon-user">
             <circle cx="8" cy="5" r="2.75"/>
             <path d="M2.75 14.5c0-2.9 2.35-5.25 5.25-5.25s5.25 2.35 5.25 5.25"/>
         </g>
-        <!-- Coauthors icon -->
         <g id="icon-users">
             <circle cx="6" cy="5" r="2.5"/>
             <path d="M1.5 14.5c0-2.5 2-4.5 4.5-4.5s4.5 2 4.5 4.5"/>
             <path d="M11 3.1a2.5 2.5 0 0 1 0 4.8"/>
             <path d="M12.5 10.4c1.2.7 2 2 2 3.6"/>
         </g>
-        <!-- Info icon, used by the UPDATED flag -->
         <g id="icon-info">
             <circle cx="8" cy="8" r="6.5"/>
             <line x1="8" y1="7.5" x2="8" y2="11.5"/>
@@ -72,9 +61,7 @@
     </defs>
 </svg>
 
-<!-- ============================================================= -->
-<!-- HEADER: site name + navigation menu                            -->
-<!-- ============================================================= -->
+<!-- HEADER -->
 <header>
     <div class="container header-container">
         <a href="/" class="site-brand" aria-label="Tiago Paúl — home">
@@ -93,15 +80,9 @@
     </div>
 </header>
 
-<!-- ============================================================= -->
-<!-- MAIN CONTENT                                                   -->
-<!-- ============================================================= -->
+<!-- MAIN CONTENT -->
 <main>
     <div class="container">
-
-        <!-- ----------------------------------------------------- -->
-        <!-- FILTER / SEARCH UI (currently disabled)               -->
-        <!-- ----------------------------------------------------- -->
 
         <!-- Search bar (disabled) -->
         <!-- <input type="text" class="search-bar" placeholder="Search papers..." oninput="applyFilters()"> -->
@@ -117,178 +98,21 @@
         </div>
         -->
 
-        <!-- Subfield filters (populated by JS when fields are active) -->
         <div class="filter-section subfield-section" id="subfield-section">
             <div class="filter-label">Filter by subfield:</div>
             <div class="filter-tags" id="subfield-filters"></div>
         </div>
 
-        <!-- ===================================================== -->
-        <!-- SECTION: WORKING PAPERS                               -->
-        <!-- ===================================================== -->
-        <h1>Working Papers</h1>
-
-        <!-- ===== PAPER: Fiscal-Mobility Propagation in Currency Unions ===== -->
-        <section class="course-box has-tags" data-tags="Macroeconomics,Labour Economics" data-subfields="Fiscal Policy,Migration" data-title="Fiscal-Mobility Propagation in Currency Unions">
-
-            <div class="course-body">
-
-            <!-- Meta row: badge, date, flag -->
-            <div class="course-university">
-                <span class="course-role">Working paper</span>
-                <span class="course-date">DECEMBER 2026</span>
-                <span class="flag-wrap">
-                    <span class="flag" role="button" tabindex="0" aria-expanded="false" data-flag-date="2026-12-11">Updated <svg class="flag-icon" viewBox="0 0 16 16" aria-hidden="true"><use href="#icon-info"/></svg></span>
-                    <span class="flag-note"><b>Updated December 2026</b>Solved the model numerically along the transition path.</span>
-                </span>
-            </div>
-
-            <!-- Title -->
-            <h2 class="course-name"><a href="research_projects/FiscMobProp/FiscMobProp.pdf" target="_blank">Fiscal-Mobility Propagation in Currency Unions</a></h2>
-
-            <!-- Authors -->
-            <p class="course-authors">
-                <svg class="author-icon" viewBox="0 0 16 16"><use href="#icon-user"/></svg>
-                <span>Solo-authored</span>
-            </p>
-
-            <!-- Buttons: files then panel toggles -->
-            <div class="course-buttons">
-                <div class="btn-group btn-files">
-                    <a href="research_projects/FiscMobProp/FiscMobProp.pdf" target="_blank" class="btn btn-main"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-doc"/></svg>Paper</a>
-                    <a href="research_projects/FiscMobProp/FiscMobProp_slides.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-slides"/></svg>Slides</a>
-                </div>
-                <span class="btn-divider" aria-hidden="true"></span>
-                <div class="btn-group btn-panels">
-                    <button type="button" class="btn-toggle" data-target="abstract-fiscmobprop" aria-expanded="false">Abstract <span class="chevron" aria-hidden="true">▾</span></button>
-                    <button type="button" class="btn-toggle" data-target="presentations-fiscmobprop" aria-expanded="false">Presentations <span class="chevron" aria-hidden="true">▾</span></button>
-                    <button type="button" class="btn-toggle" data-target="bibtex-fiscmobprop" aria-expanded="false">BibTeX <span class="chevron" aria-hidden="true">▾</span></button>
-                </div>
-            </div>
-
-            </div><!-- /.course-body -->
-
-            <!-- Panel: abstract -->
-            <div class="course-panel" id="abstract-fiscmobprop">
-                <p>I study how labour mobility shapes shock propagation in currency unions by interacting with regional fiscal space. In a New Keynesian open-economy framework, I show analytically that emigration expands fiscal space through spillovers that raise per-capita fiscal contributions, but contracts it by raising per-capita debt burdens. For constrained governments, the dominant effect determines whether mobility frees fiscal policy to cushion negative shocks, or deepens pro-cyclical consolidations that amplify them. I construct a novel LinkedIn-based panel of monthly intra-EU migration for 2000–2019, and find that SVAR-identified emigration shocks contract government consumption in highly indebted countries relative to low-debt ones, consistent with amplification prevailing under high legacy debt burdens.</p>
-            </div>
-
-            <!-- Panel: presentations -->
-            <div class="course-panel" id="presentations-fiscmobprop">
-                <ul class="presentations-inline">
-                    <li><span class="pres-date">December 2026</span><a href="https://www.bportugal.pt/en/evento/5th-banco-de-portugal-winter-research-workshop-portuguese-around-world" target="_blank">5th Banco de Portugal Winter Research Workshop</a>, Lisbon</li>
-                </ul>
-            </div>
-
-            <!-- Panel: BibTeX -->
-            <div class="course-panel course-panel-bibtex" id="bibtex-fiscmobprop">
-                <button type="button" class="btn-copy" data-target="bibtex-content-fiscmobprop">Copy</button>
-<pre id="bibtex-content-fiscmobprop">@unpublished{paul2026fiscmobprop,
-  author = {Pa{\'u}l, Tiago},
-  title  = {Fiscal-Mobility Propagation in Currency Unions},
-  year   = {2026},
-  month  = dec,
-  note   = {Working paper}
-}</pre>
-            </div>
-
-            <!-- Topic tags -->
-            <div class="course-topics">
-                <span class="tag">Macroeconomics</span>
-                <span class="tag">Fiscal policy</span>
-                <span class="tag">Migration</span>
-                <span class="tag">Currency unions</span>
-            </div>
-
-        </section>
-
-        <!-- ===================================================== -->
-        <!-- SECTION: PRE-DOCTORAL PAPERS                          -->
-        <!-- ===================================================== -->
-        <h1>Pre-Doctoral Papers</h1>
-
-        <!-- ===== PAPER: Heterogeneous Labour Market Concentration and Minimum Wage Policy ===== -->
-        <section class="course-box has-tags" data-tags="Labour Economics" data-subfields="Minimum Wages,Monopsony" data-title="Heterogeneous Labour Market Concentration and Minimum Wage Policy">
-
-            <div class="course-body">
-
-            <!-- Meta row: badge + date -->
-            <div class="course-university">
-                <span class="course-role resting">Resting paper</span>
-                <span class="course-date">NOVEMBER 2023</span>
-            </div>
-
-            <!-- Title -->
-            <h2 class="course-name"><a href="research_projects/HetLabMarCon/HetLabMarCon.pdf" target="_blank">Heterogeneous Labour Market Concentration and Minimum Wage Policy</a></h2>
-
-            <!-- Authors -->
-            <p class="course-authors">
-                <svg class="author-icon" viewBox="0 0 16 16"><use href="#icon-user"/></svg>
-                <span>Solo-authored</span>
-            </p>
-
-            <!-- Buttons: files then panel toggles -->
-            <div class="course-buttons">
-                <div class="btn-group btn-files">
-                    <a href="research_projects/HetLabMarCon/HetLabMarCon.pdf" target="_blank" class="btn btn-main"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-doc"/></svg>Paper</a>
-                    <a href="research_projects/HetLabMarCon/HetLabMarCon_slides.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-slides"/></svg>Slides</a>
-                    <a href="research_projects/HetLabMarCon/HetLabMarCon_msc.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-doc"/></svg>MSc Thesis</a>
-                </div>
-                <span class="btn-divider" aria-hidden="true"></span>
-                <div class="btn-group btn-panels">
-                    <button type="button" class="btn-toggle" data-target="abstract-hetlabmarcon" aria-expanded="false">Abstract <span class="chevron" aria-hidden="true">▾</span></button>
-                    <button type="button" class="btn-toggle" data-target="presentations-hetlabmarcon" aria-expanded="false">Presentations <span class="chevron" aria-hidden="true">▾</span></button>
-                    <button type="button" class="btn-toggle" data-target="bibtex-hetlabmarcon" aria-expanded="false">BibTeX <span class="chevron" aria-hidden="true">▾</span></button>
-                </div>
-            </div>
-
-            </div><!-- /.course-body -->
-
-            <!-- Panel: abstract -->
-            <div class="course-panel" id="abstract-hetlabmarcon">
-                <p>This paper empirically tests whether minimum wages may have positive employment effects when diverging from a perfect competition framework. I use administrative data from 1986 to 2013 to segment Portugal into several local labour markets and construct Herfindahl–Hirschman Indices to measure concentration levels in each market. I find that increased minimum wage exposure has differential employment effects depending on labour market concentration — estimates indicate employment responds negatively in highly competitive markets and positively in highly concentrated ones. These results are robust to the usage of instrumental variables and to different definitions of local labour markets, although the persistence of these effects varies across specifications. Labour markets are highly heterogeneous in their concentration level, which can help reconcile the conflicting results in the minimum wage literature and provide new policy insights.</p>
-            </div>
-
-            <!-- Panel: presentations -->
-            <div class="course-panel" id="presentations-hetlabmarcon">
-                <ul class="presentations-inline">
-                    <li><span class="pres-date">July 2023</span><a href="https://nipe.eeg.uminho.pt/en/nipe-organises-the-16th-edition-of-the-annual-meeting-of-the-portuguese-economic-journal/" target="_blank">16th Annual Meeting of the Portuguese Economic Journal</a>, Braga</li>
-                </ul>
-            </div>
-
-            <!-- Panel: BibTeX -->
-            <div class="course-panel course-panel-bibtex" id="bibtex-hetlabmarcon">
-                <button type="button" class="btn-copy" data-target="bibtex-content-hetlabmarcon">Copy</button>
-<pre id="bibtex-content-hetlabmarcon">@unpublished{paul2023hetlabmarcon,
-  author = {Pa{\'u}l, Tiago},
-  title  = {Heterogeneous Labour Market Concentration and Minimum Wage Policy},
-  year   = {2023},
-  month  = nov,
-  note   = {Working paper}
-}</pre>
-            </div>
-
-            <!-- Topic tags -->
-            <div class="course-topics">
-                <span class="tag">Labour economics</span>
-                <span class="tag">Minimum wages</span>
-                <span class="tag">Monopsony</span>
-            </div>
-
-        </section>
-        <!-- ===== END PAPER: Heterogeneous Labour Market Concentration ===== -->
+        <!-- All papers are generated here from papers.js -->
+        <div id="papers"></div>
 
     </div>
 </main>
 
-<!-- ============================================================= -->
-<!-- FOOTER: affiliation logo + copyright                           -->
-<!-- ============================================================= -->
+<!-- FOOTER -->
 <footer>
     <div class="container footer-container">
-
         <div class="footer-groups">
-
             <div class="footer-group">
                 <span class="footer-label">Affiliations:</span>
                 <div class="footer-logos">
@@ -296,7 +120,6 @@
                     <a href="https://www.lse.ac.uk/CFM" target="_blank"><img src="personal_files/cfm_logo.png" alt="Centre for Macroeconomics" class="footer-image"></a>
                 </div>
             </div>
-
             <div class="footer-group">
                 <span class="footer-label">Research funding:</span>
                 <div class="footer-logos">
@@ -304,29 +127,26 @@
                     <a href="https://becarios.fundacionlacaixa.org/en/web/guest/fellows/tiago-paul--B006319" target="_blank"><img src="personal_files/lacaixa_logo.png" alt="Fundaci&oacute;n la Caixa" class="footer-image"></a>
                 </div>
             </div>
-
         </div>
-
         <p>&copy; 2025 Tiago Pa&uacute;l</p>
     </div>
 </footer>
 
-<!-- ============================================================= -->
-<!-- SCRIPTS                                                        -->
-<!-- ============================================================= -->
-
-<!-- External: navigation menu (hamburger toggle) -->
+<!-- SCRIPTS (order matters: data → renderer → the rest) -->
+<script src="papers.js"></script>
+<script src="research_render.js"></script>
 <script src="navigation_menu.js"></script>
-
-<!-- External: NEW / UPDATED flags -->
 <script src="card_flags.js"></script>
 
-<!-- ----------------------------------------------------- -->
-<!-- SCRIPT: filter logic (field / subfield / search)      -->
-<!-- ----------------------------------------------------- -->
+<!-- Filter logic (field / subfield / search) -->
 <script>
-    // Filter logic (used when the filter UI above is uncommented)
-    const subfieldsByField = { 'Labour Economics': ['Minimum Wages', 'Monopsony'] };
+    // Built automatically from papers.js
+    const subfieldsByField = {};
+    PAPERS.forEach(p => p.fields.forEach(f => {
+        if (!subfieldsByField[f]) subfieldsByField[f] = new Set();
+        p.subfields.forEach(sf => subfieldsByField[f].add(sf));
+    }));
+
     let activeFields = new Set(['all']);
     let activeSubfields = new Set();
 
@@ -410,11 +230,8 @@
     }
 </script>
 
-<!-- ----------------------------------------------------- -->
-<!-- SCRIPT: panel toggles + copy-to-clipboard             -->
-<!-- ----------------------------------------------------- -->
+<!-- Panel toggles + copy-to-clipboard (unchanged) -->
 <script>
-    // Toggle panels and copy-to-clipboard
     document.addEventListener('DOMContentLoaded', () => {
         document.querySelectorAll('.btn-toggle').forEach(button => {
             button.addEventListener('click', () => {
