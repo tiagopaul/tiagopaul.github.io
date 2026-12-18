@@ -1385,6 +1385,13 @@ footer {
     color: rgb(21, 96, 130);
 }
 
+/* "/5" scale, lighter so the score itself stands out */
+.eval-scale {
+    font-weight: 400;
+    opacity: 0.65;
+    margin-left: 1px;
+}
+
 .eval-dropdown a:hover,
 .eval-dropdown a:focus-visible {
     background-color: rgba(21, 96, 130, 0.08);
