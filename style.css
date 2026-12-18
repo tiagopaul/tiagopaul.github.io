@@ -1369,6 +1369,20 @@ footer {
     text-decoration: none;
     font-size: 0.81rem;
     white-space: nowrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+
+/* Score badge, right-aligned so the numbers line up across years */
+.eval-score {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background-color: rgba(21, 96, 130, 0.1);
+    color: rgb(21, 96, 130);
 }
 
 .eval-dropdown a:hover,
