@@ -100,7 +100,13 @@
                 </h2>
                 <div class="course-buttons">
                     <a href="teaching_files/EC2B3_Syllabus.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-doc"/></svg>Syllabus</a>
-                    <a href="teaching_files/07-EC2B3_WT26_Tiago_Paul.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-star"/></svg>Evaluations</a>
+                    <div class="eval-menu">
+                        <button type="button" class="btn-toggle eval-toggle" aria-haspopup="true" aria-expanded="false"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-star"/></svg>Evaluations <span class="chevron" aria-hidden="true">▾</span></button>
+                        <div class="eval-dropdown" role="menu" hidden>
+                            <!-- One line per year, newest first -->
+                            <a href="teaching_files/07-EC2B3_WT26_Tiago_Paul.pdf" target="_blank" role="menuitem">Winter Term 2025/26</a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -116,7 +122,13 @@
                 </h2>
                 <div class="course-buttons">
                     <a href="teaching_files/EC1A3_Syllabus.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-doc"/></svg>Syllabus</a>
-                    <a href="teaching_files/14-EC1A3_AT25_Tiago_Paul.pdf" target="_blank" class="btn"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-star"/></svg>Evaluations</a>
+                    <div class="eval-menu">
+                        <button type="button" class="btn-toggle eval-toggle" aria-haspopup="true" aria-expanded="false"><svg class="btn-icon" viewBox="0 0 16 16"><use href="#icon-star"/></svg>Evaluations <span class="chevron" aria-hidden="true">▾</span></button>
+                        <div class="eval-dropdown" role="menu" hidden>
+                            <!-- One line per year, newest first -->
+                            <a href="teaching_files/14-EC1A3_AT25_Tiago_Paul.pdf" target="_blank" role="menuitem">Autumn Term 2025/26</a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -152,6 +164,7 @@
 </footer>
 
 <script src="js/navigation_menu.js"></script>
+<script src="js/eval_menu.js"></script>
 
 </body>
 </html>
