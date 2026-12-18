@@ -1328,3 +1328,72 @@ footer {
         margin-bottom: 12px;
     }
 }
+
+/* -----------------------------------------------------
+   EVALUATIONS POP-OVER (teaching cards)
+   Floats over the page, so opening it never changes the
+   height of its card or the card beside it.
+----------------------------------------------------- */
+.eval-menu {
+    position: relative;
+    display: inline-flex;
+}
+
+.eval-menu.open {
+    z-index: 20;   /* above neighbouring cards */
+}
+
+.eval-dropdown {
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    min-width: 100%;
+    background: #ffffff;
+    border: 1px solid #e4e7ea;
+    border-radius: 9px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.12);
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.eval-dropdown[hidden] {
+    display: none;
+}
+
+.eval-dropdown a {
+    padding: 6px 10px;
+    border-radius: 6px;
+    color: rgb(21, 96, 130);
+    text-decoration: none;
+    font-size: 0.81rem;
+    white-space: nowrap;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+
+/* Score badge, right-aligned so the numbers line up across years */
+.eval-score {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background-color: rgba(21, 96, 130, 0.1);
+    color: rgb(21, 96, 130);
+}
+
+/* "/5" scale, lighter so the score itself stands out */
+.eval-scale {
+    font-weight: 400;
+    opacity: 0.65;
+    margin-left: 1px;
+}
+
+.eval-dropdown a:hover,
+.eval-dropdown a:focus-visible {
+    background-color: rgba(21, 96, 130, 0.08);
+    color: rgb(255, 82, 82);
+}
