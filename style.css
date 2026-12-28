@@ -1205,6 +1205,28 @@ footer {
 
 .course-panel .presentations-inline li {
     margin-bottom: 6px;
+    /* date | conference | location (right-aligned, as on the CV) */
+    display: grid;
+    grid-template-columns: 8.5em 1fr auto;
+    column-gap: 1em;
+    align-items: baseline;
+}
+
+.course-panel .pres-loc {
+    color: #8b949c;
+    white-space: nowrap;
+    text-align: right;
+}
+
+/* Narrow screens: location drops under the conference name */
+@media (max-width: 600px) {
+    .course-panel .presentations-inline li {
+        grid-template-columns: 8.5em 1fr;
+    }
+    .course-panel .pres-loc {
+        grid-column: 2;
+        text-align: left;
+    }
 }
 
 .course-panel .presentations-inline li:last-child {
@@ -1214,9 +1236,6 @@ footer {
 .course-panel .pres-date {
     font-weight: 600;
     color: rgb(21, 96, 130);
-    display: inline-block;
-    min-width: 8.5em;   /* fits the longest date, e.g. "September 2026" */
-    margin-right: 1em;  /* constant gap before the conference name */
 }
 
 .course-panel-bibtex {
