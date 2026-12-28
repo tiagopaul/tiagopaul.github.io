@@ -1212,6 +1212,11 @@ footer {
     align-items: baseline;
 }
 
+/* Optional host institution, grey after the conference name */
+.course-panel .pres-host {
+    color: #8b949c;
+}
+
 .course-panel .pres-loc {
     color: #8b949c;
     white-space: nowrap;
@@ -1226,6 +1231,13 @@ footer {
     .course-panel .pres-loc {
         grid-column: 2;
         text-align: left;
+    }
+    /* Host on its own line, without the separator dot */
+    .course-panel .pres-host {
+        display: block;
+    }
+    .course-panel .pres-sep {
+        display: none;
     }
 }
 

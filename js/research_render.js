@@ -69,7 +69,7 @@
             <div class="course-panel" id="presentations-${p.id}">
                 <ul class="presentations-inline">
                     ${p.presentations.map(pr =>
-                        `<li><span class="pres-date">${pr.date}</span><a href="${pr.url}" target="_blank">${pr.name}</a><span class="pres-loc">${pr.city}${pr.country ? ', ' + pr.country : ''}</span></li>`
+                        `<li><span class="pres-date">${pr.date}</span><span class="pres-event"><a href="${pr.url}" target="_blank">${pr.name}</a>${pr.host ? `<span class="pres-host"><span class="pres-sep"> · </span>${pr.host}</span>` : ''}</span><span class="pres-loc">${pr.city}${pr.country ? ', ' + pr.country : ''}</span></li>`
                     ).join('\n')}
                 </ul>
             </div>` : '';
